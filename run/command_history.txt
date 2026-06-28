@@ -1,0 +1,50 @@
+/chatbot select qwen2.5:0.5b
+/chatbot Hello
+/chatbot How are you?
+/chatbot select hf.co/unsloth/gemma-3-270m-it-GGUF:UD-Q4_K_XL
+/chatbot How are you?
+/chatbot great
+/chatbot what.
+/chatbot are you ok?
+/chatbot say cheese
+/chatbot select qwen2.5:0.5b
+/cls
+/chatbot Hello!
+/chatbot Say "cheese"
+/chatbot What is a Cat?
+/chatbot clearHistory
+/chatbot selectModel qwen2.5:0.5b
+/chatbot Hello
+/chatbot What are you?
+/chatbot selectModel qwen2.5:0.5b
+/chatbot yo yo yo
+/chatbot clearHistory
+/chatbot my name is kalle
+/chatbot what is my name?
+/chatbot clearHistory
+/chatbot what is my name?
+/chatbot
+/chatbot clearHistory
+/chatbot selectModel
+/chatbot selectModel §cCouldn't connect to Ollama
+/chatbot yo yo yo
+/chatbot config
+/chatbot config get
+/chatbot config set
+/chatbot config get
+/chatbot config set ip http://localhost:12345
+/chatbot selectModel qwen2.5:0.5b
+/chatbot Hello there!
+/chatbot selectModel qwen2.5:0.5b
+/chatbot Hello there!
+/chatbot config set ip http://localhost:12345
+/chatbot selectModel qwen2.5:0.5b
+/chatbot Hello there!
+/chatbot clearHistory
+/chatbot config get
+/chatbot config set ip localhost:12345
+/chatbot selectModel qwen2.5:0.5b
+/chatbot hi
+/chatbot Tell me a joke.
+/chatbot FUNNIER
+/chatbot tell me the funniest joke ever

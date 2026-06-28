@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "chatbot",
+  "version": "${version}",
+  "name": "ChatBot",
+  "description": "Chat with a Locally running AI! Woah!",
+  "authors": ["DoctorMouse"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/chatbot/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.mouse.chatbot.client.ChatbotClient"
+    ],
+    "main": [
+      "dev.mouse.chatbot.Chatbot"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
